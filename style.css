@@ -1,0 +1,189 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.main-header{
+    height: 80px;
+    border-top: 2px solid black;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    box-shadow: 0 3px 6px 0 rgba(0, 0, 0, .2);
+}
+.header-logo{
+    /* float: left;
+    width: 10%; */
+}
+.header-logo-img{
+    display: block;
+    height: 37px;
+    width: 130px;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+/* .header-login{
+    display: flex;
+    float: right;
+    justify-content: space-evenly;
+    flex-direction: row;
+} */
+.login-data{
+    font-size: 12px;
+    color: #2C4152;
+    font-family: sans-serif;
+    text-decoration: none;
+    padding: 15px 10px 10px 7px;
+}
+.visit-btn{
+    background: black;
+    color: white;
+}
+.header-nav{
+    display: flex;
+    margin-top: 30px;
+    margin-left: 10%;
+    /* justify-content: space-evenly; */
+}
+.header-nav-item{
+    text-decoration: none;
+    font-size: 16px;
+    font-family:sans-serif ;
+    color: #333333;
+    text-transform: uppercase;
+    padding: 0px 16px;
+}
+.header-nav-item:hover{
+    font-weight: bold;
+}
+.header-search{
+    display: flex;
+}
+.header-login{
+    margin: 0 0 11px;
+}
+.search-input-field{
+    height: 33px;
+    width: 220px;
+    border-radius: 17px;
+    background: #fffded;
+    border: none;
+    columns: black;
+    border: 1px solid #2c4152;
+    
+}
+.fav-item ,.cart-item{
+    border: 1px solid transparent;
+    border-radius: 50%;
+    height: 34px;
+    display: flex;
+    width: 34px;
+    align-items: center;
+    justify-content: center;
+    /* //background: beige; */
+}
+.search-icon{
+    position: relative;
+    right: 30px;
+    top: 2px;
+}
+/* .header-login-search{
+    width: 60%;
+    float: right;
+} */
+ .courosel{
+    /* display: flex; */
+    margin-top: 6px;
+    border-radius: 0;
+    box-shadow: 0 3px 6px 0 rgba(0, 0, 0, .2);
+ }
+ .courosel-data{
+    background-color:#c2c9b2;
+    width: 50%;
+    text-align: center;
+    padding-top: 10%;
+    border-top-right-radius: 20px;
+     border-bottom-right-radius: 20px;
+     box-shadow: 0 3px 6px 0 rgba(0, 0, 0, .2);
+ }
+ .courosel-img{
+     width: 50%;
+     border-top-left-radius: 20px;
+     border-bottom-left-radius: 20px;
+     box-shadow: 0 3px 6px 0 rgba(0, 0, 0, .2);
+    img{
+        background-size: cover;
+       
+    
+    }
+ }
+ .courose-div{
+    display: flex;
+    justify-content: center;
+    box-shadow: 0 3px 6px 0 rgba(0, 0, 0, .2);
+    padding: 0 10%;
+ }
+ .brand{
+    color: white;
+    font-family: math;
+    font-size: 14px;
+    background: #555366;
+    padding: 20px;
+ }
+ h3{
+    font-family: monospace;
+    font-size: 2rem;
+    padding: 15px;
+ }
+ .offer{
+    font-weight: bold;
+    font-size: 2rem;
+    padding: 16px;
+    font-family: sans-serif;
+ }
+ .btn-class{
+    button{
+        padding: 5px 15px;
+        background: black;
+        color: white;
+        border-radius: 22px;
+
+    }
+ }
+ .card-container{
+    display: flex;
+    justify-content: space-evenly;
+ }
+ .card-image1{
+    background-image: url(img1.jpg);
+ }
+ .card-image2{
+    background-image: url(img2.webp);
+ }
+ .card-image3{
+    background-image: url(3.jpg);
+ }
+ .card-image4{
+    background-image: url(4.jpg);
+ }
+ .card-image1 ,.card-image2 ,.card-image3 ,.card-image4{
+    background-size: cover;
+    height: 420px;
+    width: 326px;
+    border-radius: 20px;
+ }
+ h2{
+    font-family: sans-serif;
+    text-align: center;
+    padding: 25px;
+    font-weight: bolder;
+ }
+ .card-brand{
+    font-weight: 600;
+    font-size: 22px;
+    text-align: center;
+    padding: 10px;
+    font-family: serif;
+ }
+ .card-price{
+    text-align: center;
+ }
